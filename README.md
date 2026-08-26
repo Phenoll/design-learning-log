@@ -5,7 +5,7 @@ This repository documents my ongoing learning and practice in Product Design (UX
 ## Figma Practice File
 I maintain a single Figma file where I explore and practice UX and UI concepts through small, experimental designs and interface drafts.
 
-- Figma practice file: [PASTE LINK HERE]
+- Figma practice file: https://www.figma.com/design/VeaKhaZ6aeKiu0Lp7dFifE/SAPI?node-id=163-41&p=f&t=qhAljQZNhX0OiVXQ-0
 
 These designs are not final products. They represent my thinking, experimentation, and growth as I learn UX principles and interface design.
 
